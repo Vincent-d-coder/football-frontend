@@ -4,6 +4,7 @@ import PlayerDetails from "./pages/PlayerDetails.jsx";
 import AddPlayer from "./pages/AddPlayer.jsx";
 import EditPlayer from "./pages/EditPlayer.jsx";
 import PlayersList from "./pages/PlayersList.jsx";
+import "./App.css";
 
 function App() {
   return (

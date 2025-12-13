@@ -89,21 +89,22 @@ function AddPlayer() {
 
       {/* FORM */}
       <form onSubmit={handleSubmit} style={{ marginTop: "10px" }}>
-        {Object.keys(form).map((key) => (
-          <div key={key} style={{ marginBottom: "10px" }}>
-            <label>{key}</label>
-            <input
-              name={key}
-              value={form[key]}
-              onChange={handleChange}
-              style={{ width: "200px" }}
-            />
-          </div>
-        ))}
+  {Object.keys(form).map((key) => (
+    <div key={key} className="form-group">
+  <label>{key}</label>
+  <input
+    name={key}
+    value={form[key]}
+    onChange={handleChange}
+  />
+</div>
+       
+   
+  ))}
 
-        <button type="submit">Add Player</button> <br/><br/>
-        <button type="button" onClick={handleViewPlayer}>View Player</button>
-      </form>
+  <button type="submit">Add Player</button> <br/><br/>
+  <button type="button" onClick={handleViewPlayer}>View Player</button>
+</form>
     </div>
   );
 }
